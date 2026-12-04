@@ -877,3 +877,316 @@ ipconfig
 ---
 
 > 📷 **配图与归档说明**：本文已插入 13 张脱敏精选截图（存放于 `/assets/images/hongri1/`）。含明文域管密码的横向命令行截图未放入公开仓库，完整 76 张过程截图已在本地 `红日1截图归档/raw/` 备份；若后续要公开阶段 5 横向截图，请先对密码区域打码。
+
+---
+
+## 附录：完整过程截图归档（共 76 张，按时间顺序）
+
+> 以下为本次复现保存的全部 76 张截图（存放于 /assets/images/hongri1/all/），按拍摄时间顺序排列，覆盖外网侦察、yxcms 后台 getshell、Win7 内网侦察、Win2K3/DC 横向、代理转发排错、NTDS 离线导出、哈希解析、PtH/黄金票据与 psexec 拿下 DC SYSTEM 全流程。**含明文域管密码的命令行截图已做打码处理**；未脱敏原图仅保存在本地仓库外归档，未提交公开仓库。
+
+**shot-01** · 2026-12-03 19:04
+
+![shot-01](/assets/images/hongri1/all/shot-01.png)
+
+**shot-02** · 2026-12-03 19:31
+
+![shot-02](/assets/images/hongri1/all/shot-02.png)
+
+**shot-03** · 2026-12-03 19:35
+
+![shot-03](/assets/images/hongri1/all/shot-03.png)
+
+**shot-04** · 2026-12-03 19:40
+
+![shot-04](/assets/images/hongri1/all/shot-04.png)
+
+**shot-05** · 2026-12-03 19:41
+
+![shot-05](/assets/images/hongri1/all/shot-05.png)
+
+**shot-06** · 2026-12-03 19:41
+
+![shot-06](/assets/images/hongri1/all/shot-06.png)
+
+**shot-07** · 2026-12-03 19:48
+
+![shot-07](/assets/images/hongri1/all/shot-07.png)
+
+**shot-08** · 2026-12-03 19:54
+
+![shot-08](/assets/images/hongri1/all/shot-08.png)
+
+**shot-09** · 2026-12-03 19:55
+
+![shot-09](/assets/images/hongri1/all/shot-09.png)
+
+**shot-10** · 2026-12-03 19:59
+
+![shot-10](/assets/images/hongri1/all/shot-10.png)
+
+**shot-11** · 2026-12-03 20:00
+
+![shot-11](/assets/images/hongri1/all/shot-11.png)
+
+**shot-12** · 2026-12-03 20:05
+
+![shot-12](/assets/images/hongri1/all/shot-12.png)
+
+**shot-13** · 2026-12-03 20:13
+
+![shot-13](/assets/images/hongri1/all/shot-13.png)
+
+**shot-14** · 2026-12-03 20:21
+
+![shot-14](/assets/images/hongri1/all/shot-14.png)
+
+**shot-15** · 2026-12-03 20:21
+
+![shot-15](/assets/images/hongri1/all/shot-15.png)
+
+**shot-16** · 2026-12-03 20:25
+
+![shot-16](/assets/images/hongri1/all/shot-16.png)
+
+**shot-17** · 2026-12-03 20:26
+
+![shot-17](/assets/images/hongri1/all/shot-17.png)
+
+**shot-18** · 2026-12-03 20:28
+
+![shot-18](/assets/images/hongri1/all/shot-18.png)
+
+**shot-19** · 2026-12-03 20:36
+
+![shot-19](/assets/images/hongri1/all/shot-19.png)
+
+**shot-20** · 2026-12-03 20:40
+
+![shot-20](/assets/images/hongri1/all/shot-20.png)
+
+**shot-21** · 2026-12-03 21:02
+
+![shot-21](/assets/images/hongri1/all/shot-21.png)
+
+**shot-22** · 2026-12-03 21:07
+
+![shot-22](/assets/images/hongri1/all/shot-22.png)
+
+**shot-23** · 2026-12-03 21:18
+
+![shot-23](/assets/images/hongri1/all/shot-23.png)
+
+**shot-24** · 2026-12-03 22:18
+
+![shot-24](/assets/images/hongri1/all/shot-24.png)
+
+**shot-25** · 2026-12-03 22:23
+
+![shot-25](/assets/images/hongri1/all/shot-25.png)
+
+**shot-26** · 2026-12-03 22:25
+
+![shot-26](/assets/images/hongri1/all/shot-26.png)
+
+**shot-27** · 2026-12-03 22:28
+
+![shot-27](/assets/images/hongri1/all/shot-27.png)
+
+**shot-28** · 2026-12-03 22:42
+
+![shot-28](/assets/images/hongri1/all/shot-28.png)
+
+**shot-29** · 2026-12-03 22:52
+
+![shot-29](/assets/images/hongri1/all/shot-29.png)
+
+**shot-30** · 2026-12-03 22:52
+
+![shot-30](/assets/images/hongri1/all/shot-30.png)
+
+**shot-31** · 2026-12-03 22:52
+
+![shot-31](/assets/images/hongri1/all/shot-31.png)
+
+**shot-32** · 2026-12-03 23:01
+
+![shot-32](/assets/images/hongri1/all/shot-32.png)
+
+**shot-33** · 2026-12-03 23:05
+
+![shot-33](/assets/images/hongri1/all/shot-33.png)
+
+**shot-34** · 2026-12-03 23:11
+
+![shot-34](/assets/images/hongri1/all/shot-34.png)
+
+**shot-35** · 2026-12-03 23:16
+
+![shot-35](/assets/images/hongri1/all/shot-35.png)
+
+**shot-36** · 2026-12-03 23:16
+
+![shot-36](/assets/images/hongri1/all/shot-36.png)
+
+**shot-37** · 2026-12-03 23:21
+
+![shot-37](/assets/images/hongri1/all/shot-37.png)
+
+**shot-38** · 2026-12-03 23:32
+
+![shot-38](/assets/images/hongri1/all/shot-38.png)
+
+**shot-39** · 2026-12-03 23:40
+
+![shot-39](/assets/images/hongri1/all/shot-39.png)
+
+**shot-40** · 2026-12-03 23:40
+
+![shot-40](/assets/images/hongri1/all/shot-40.png)
+
+**shot-41** · 2026-12-03 23:46
+
+![shot-41](/assets/images/hongri1/all/shot-41.png)
+
+**shot-42** · 2026-12-03 23:50
+
+![shot-42](/assets/images/hongri1/all/shot-42.png)
+
+**shot-43** · 2026-12-03 23:53
+
+![shot-43](/assets/images/hongri1/all/shot-43.png)
+
+**shot-44** · 2026-12-03 23:55
+
+![shot-44](/assets/images/hongri1/all/shot-44.png)
+
+**shot-45** · 2026-12-03 23:57
+
+![shot-45](/assets/images/hongri1/all/shot-45.png)
+
+**shot-46** · 2026-12-04 00:00
+
+![shot-46](/assets/images/hongri1/all/shot-46.png)
+
+**shot-47** · 2026-12-04 00:06
+
+![shot-47](/assets/images/hongri1/all/shot-47.png)
+
+**shot-48** · 2026-12-04 00:06
+
+![shot-48](/assets/images/hongri1/all/shot-48.png)
+
+**shot-49** · 2026-12-04 00:07
+
+![shot-49](/assets/images/hongri1/all/shot-49.png)
+
+**shot-50** · 2026-12-04 00:11
+
+![shot-50](/assets/images/hongri1/all/shot-50.png)
+
+**shot-51** · 2026-12-04 00:18
+
+![shot-51](/assets/images/hongri1/all/shot-51.png)
+
+**shot-52** · 2026-12-04 00:21
+
+![shot-52](/assets/images/hongri1/all/shot-52.png)
+
+**shot-53** · 2026-12-04 00:23
+
+![shot-53](/assets/images/hongri1/all/shot-53.png)
+
+**shot-54** · 2026-12-04 00:23
+
+![shot-54](/assets/images/hongri1/all/shot-54.png)
+
+**shot-55** · 2026-12-04 00:27
+
+![shot-55](/assets/images/hongri1/all/shot-55.png)
+
+**shot-56** · 2026-12-04 00:28
+
+![shot-56](/assets/images/hongri1/all/shot-56.png)
+
+**shot-57** · 2026-12-04 00:31
+
+![shot-57](/assets/images/hongri1/all/shot-57.png)
+
+**shot-58** · 2026-12-04 00:34
+
+![shot-58](/assets/images/hongri1/all/shot-58.png)
+
+**shot-59** · 2026-12-04 00:35
+
+![shot-59](/assets/images/hongri1/all/shot-59.png)
+
+**shot-60** · 2026-12-04 18:59
+
+![shot-60](/assets/images/hongri1/all/shot-60.png)
+
+**shot-61** · 2026-12-04 18:59
+
+![shot-61](/assets/images/hongri1/all/shot-61.png)
+
+**shot-62** · 2026-12-04 19:06
+
+![shot-62](/assets/images/hongri1/all/shot-62.png)
+
+**shot-63** · 2026-12-04 19:06
+
+![shot-63](/assets/images/hongri1/all/shot-63.png)
+
+**shot-64** · 2026-12-04 19:16
+
+![shot-64](/assets/images/hongri1/all/shot-64.png)
+
+**shot-65** · 2026-12-04 19:16
+
+![shot-65](/assets/images/hongri1/all/shot-65.png)
+
+**shot-66** · 2026-12-04 19:16
+
+![shot-66](/assets/images/hongri1/all/shot-66.png)
+
+**shot-67** · 2026-12-04 19:24
+
+![shot-67](/assets/images/hongri1/all/shot-67.png)
+
+**shot-68** · 2026-12-04 19:25
+
+![shot-68](/assets/images/hongri1/all/shot-68.png)
+
+**shot-69** · 2026-12-04 19:32
+
+![shot-69](/assets/images/hongri1/all/shot-69.png)
+
+**shot-70** · 2026-12-04 19:32
+
+![shot-70](/assets/images/hongri1/all/shot-70.png)
+
+**shot-71** · 2026-12-04 19:35
+
+![shot-71](/assets/images/hongri1/all/shot-71.png)
+
+**shot-72** · 2026-12-04 19:38
+
+![shot-72](/assets/images/hongri1/all/shot-72.png)
+
+**shot-73** · 2026-12-04 19:42
+
+![shot-73](/assets/images/hongri1/all/shot-73.png)
+
+**shot-74** · 2026-12-04 19:45
+
+![shot-74](/assets/images/hongri1/all/shot-74.png)
+
+**shot-75** · 2026-12-04 19:49
+
+![shot-75](/assets/images/hongri1/all/shot-75.png)
+
+**shot-76** · 2026-12-04 20:13
+
+![shot-76](/assets/images/hongri1/all/shot-76.png)
+
+
+
